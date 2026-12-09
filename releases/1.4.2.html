@@ -1,0 +1,27 @@
+<html lang="zh-cn">
+<head>
+    <meta charset="UTF-8">
+    <title>版本 1.4.2 发布日志</title>
+    <meta name="description" content="Swift Craft Launcher 版本 1.4.2 发布日志">
+    <meta name="keywords" content="Swift Craft Launcher, 发布日志, 版本 1.4.2">
+    <meta content="light dark" name="color-scheme">
+    <link media="all" href="https://swift-craft-launcher-assets-doc.pages.dev/css/app.css" type="text/css" rel="stylesheet">
+</head>
+<body dir="ltr" id="release-1.4.2" class="AppleTopic apd-topic dark-mode-enabled" data-istaskopen="true" data-designversion="2">
+    <a name="release-1.4.2"></a>
+    <div id="release-1.4.2-body">
+        <div class="TaskBody" role="region" aria-hidden="false" id="aria-release-1.4.2-body">
+            <h5>新功能</h5>
+<p style="font-size:11px;">Feat: 优化整合包安装与导出，复用已获取的版本和依赖信息，覆盖文件只扫描一次，减少网络请求和等待</p>
+<p style="font-size:11px;">Feat: 优化皮肤与披风加载，打开皮肤管理只请求一次档案，披风只下载一次，渲染改到后台线程</p>
+<p style="font-size:11px;">Feat: 统一玩家列表状态与凭据加载，切换账号不再重写钥匙串全部凭据</p>
+<h5>修复</h5>
+<p style="font-size:11px;">Fix: 修复原生库 JAR 损坏后不重新下载的问题，SHA1 不匹配时自动重下</p>
+<p style="font-size:11px;">Fix: 修复皮肤库分页游标参数未正确绑定、以及切换披风时旧临时文件残留的问题</p>
+<p style="font-size:11px;">Fix: 修复服务器地址新增/编辑/删除及一键安装后，本地资源和存档详情不刷新的问题</p>
+<h5>注意点</h5>
+<p style="font-size:11px;">Note: 本次以性能优化和底层重构为主，但也紧急修复上个版本切换 MUA 登录后，因 GitHub Actions 未替换 Actions secrets 导致的 MUA 无法登录问题</p>
+        </div>
+    </div>
+</body>
+</html>
