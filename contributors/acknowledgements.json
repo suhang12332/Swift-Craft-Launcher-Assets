@@ -106,5 +106,23 @@
     "url": "https://github.com/functy23/TouchBarSupport",
     "avatar": "http://github.com/functy23.png",
     "description": "Standalone Swift package that brings a configurable Touch Bar to macOS apps"
+  },
+  {
+    "name": "MinecraftServerKit",
+    "url": "https://github.com/suhang12332/MinecraftServerKit",
+    "avatar": "https://github.com/suhang12332.png",
+    "description": "A Swift package for querying Minecraft Java Edition server status and resolving server addresses."
+  },
+  {
+    "name": "CrashReportKit",
+    "url": "https://github.com/suhang12332/CrashReportKit",
+    "avatar": "https://github.com/suhang12332.png",
+    "description": "A Swift package for collecting Minecraft game crash diagnostics into a single zip archive."
+  },
+  {
+    "name": "FileTreeKit",
+    "url": "https://github.com/suhang12332/FileTreeKit",
+    "avatar": "https://github.com/suhang12332.png",
+    "description": "A macOS Swift package providing a native, selectable file tree for SwiftUI."
   }
 ]
